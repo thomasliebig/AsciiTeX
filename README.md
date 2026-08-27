@@ -1,3 +1,35 @@
+# AsciiTeX — TeX-like typesetting for terminal and plain-text documents
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
+
+AsciiTeX is a small Python compiler that turns TeX-like source into polished, fixed-width Unicode documents. It is designed for technical notes, CLI output, README examples, test fixtures, teaching material, and any document that must remain readable without HTML, PDF, or a GUI.
+
+Unlike an ASCII-art generator, AsciiTeX provides document structure: sections, equations, figures, diagrams, tables, bibliography entries, automatic numbering, labels, and cross-references.
+
+## Why AsciiTeX?
+
+- **Text-first:** source and output are easy to inspect, search, version, and diff.
+- **Technical-document features:** equations, references, figures, diagrams, tables, and bibliographies.
+- **Unicode output:** expressive monospaced layouts without a browser or document viewer.
+- **Extensible Python design:** register only the features you need.
+- **Useful in automation:** generate deterministic documentation for terminals, logs, snapshots, and CI artifacts.
+
+## Quick start
+
+```bash
+git clone https://github.com/thomasliebig/AsciiTeX.git
+cd AsciiTeX
+jupyter notebook asciitex_readme_demo.ipynb
+```
+
+The compiler and extensions are plain Python modules, so they can also be imported directly into another Python project.
+
+## Example output
+
+<details>
+<summary>Open the complete AsciiTeX-generated document</summary>
+
 ```text
                         AsciiTeX — TeX-like documents for monospaced output                         
                                                                                                     
@@ -126,5 +158,16 @@
       a^2 + b^2 = c^2                                                                               
     \end{equation}                                                                                  
                                                                                                     
-                                         README-style demo                                          ```
+                                        README-style demo
+```
+
+</details>
+
+## Related project
+
+Prefer an editor with live preview? [AsciiTeX Studio](https://github.com/thomasliebig/asciitexstudio) runs the compiler locally in the browser with Monaco, Vue, Pyodide, project files, and an installable PWA.
+
+## License
+
+AsciiTeX is available under the [MIT License](LICENSE).
 
