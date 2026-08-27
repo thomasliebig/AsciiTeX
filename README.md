@@ -25,6 +25,18 @@ jupyter notebook asciitex_readme_demo.ipynb
 
 The compiler and extensions are plain Python modules, so they can also be imported directly into another Python project.
 
+## When to use AsciiTeX
+
+| Need | Best fit |
+| --- | --- |
+| Searchable, diff-friendly technical documents for terminals or repositories | **AsciiTeX** |
+| Browser-based live editing and preview | [AsciiTeX Studio](https://github.com/thomasliebig/asciitexstudio) |
+| Print-quality PDF publishing | LaTeX |
+| Lightweight prose with simple formatting | Markdown |
+| Decorative banners or logos only | An ASCII-art generator |
+
+AsciiTeX is deliberately optimized for structured monospaced output. It is not a LaTeX-to-PDF replacement and it is more than a text-art generator.
+
 ## Example output
 
 <details>
@@ -170,4 +182,8 @@ Prefer an editor with live preview? [AsciiTeX Studio](https://github.com/thomasl
 ## License
 
 AsciiTeX is available under the [MIT License](LICENSE).
+
+## Contributing
+
+Questions, bug reports, examples, and focused pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for useful contribution ideas and a lightweight development workflow.
 
