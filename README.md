@@ -17,9 +17,30 @@ Unlike an ASCII-art generator, AsciiTeX provides document structure: sections, e
 
 ## Quick start
 
+Clone the repository and run the standalone Python example:
+
 ```bash
 git clone https://github.com/thomasliebig/AsciiTeX.git
 cd AsciiTeX
+python asciitex_quickstart.py
+```
+
+Expected output:
+
+```text
+1 QUICK START
+─────────────
+┌───────────────┐
+│a^2 + b^2 = c^2│
+└───────────────┘
+See section 1.
+```
+
+The example uses a fixed 17-column canvas and trims only trailing whitespace from rendered lines, making the displayed output deterministic.
+
+For the full notebook demo, run:
+
+```bash
 jupyter notebook asciitex_readme_demo.ipynb
 ```
 
